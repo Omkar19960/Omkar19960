@@ -11,6 +11,11 @@
 
 </div>
 
+<p align="center">
+  <img src="banner.png" width="100%" alt="Omkar Mortale AI Developer Banner">
+</p>
+
+<br/>
 ---
 
 ## 🚀 About Me
@@ -31,9 +36,6 @@
 </p>
 
 
-<p align="center">
-  <img src="banner.png" width="100%" alt="Omkar Mortale AI Developer Banner">
-</p>
 
 ---
 
