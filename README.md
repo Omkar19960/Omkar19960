@@ -52,6 +52,18 @@
 
 ## 📊 GitHub Analytics
 
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Omkar19960/Omkar19960/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
+</p>
+
+<h2 align="center">📊 3D Contribution Graph</h2>
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D Contribution Graph"/>
+</p>
+
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Omkar19960&show_icons=true&theme=tokyonight&hide_border=true" />
