@@ -30,6 +30,11 @@
 <img src="https://skillicons.dev/icons?i=python,mysql,html,css,js,git,github,vscode" />
 </p>
 
+
+<p align="center">
+  <img src="banner.png" width="100%" alt="Omkar Mortale AI Developer Banner">
+</p>
+
 ---
 
 ## 📌 Featured Projects
