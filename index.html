@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omkar Mortale | Developer Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #050b16;
+  color: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+nav {
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #12344b;
+}
+
+.logo {
+  color: #00e5ff;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.hero {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 7vw, 65px);
+}
+
+.hero h1 span {
+  color: #00e5ff;
+}
+
+.hero h2 {
+  color: #9eb4c9;
+  margin: 15px;
+}
+
+.hero p {
+  color: #aab8c5;
+  max-width: 600px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 28px;
+  background: #00c8e5;
+  color: #001018;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+section {
+  padding: 65px 8%;
+}
+
+h2.title {
+  color: #00e5ff;
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 25px;
+  background: #101d2d;
+  border: 1px solid #16435b;
+  border-radius: 12px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #00e5ff;
+}
+
+.card h3 {
+  color: #00e5ff;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #b7c5d2;
+}
+
+.card a {
+  color: #00e5ff;
+  display: inline-block;
+  margin-top: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  border-top: 1px solid #12344b;
+  color: #9eb4c9;
+}
+
+@media(max-width:600px) {
+  nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+  nav a {
+    margin: 0 6px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">OMKAR.DEV</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <h1>Hi, I'm <span>Omkar Mortale</span> 👋</h1>
+  <h2>Data Science | Python | AI Enthusiast</h2>
+  <p>
+    I love exploring technology, analyzing data,
+    building machine learning projects and learning
+    new things every day.
+  </p>
+  <a class="btn"
+     href="https://github.com/Omkar19960">
+     Explore My GitHub
+  </a>
+</header>
+
+<section id="about">
+  <h2 class="title">About Me</h2>
+  <div class="card">
+    <p>
+      I'm a student passionate about Python,
+      Data Science, Machine Learning and Artificial
+      Intelligence. I enjoy building projects and
+      improving my technical skills.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="title">My Skills</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>🐍 Python</h3>
+      <p>Python programming and data processing.</p>
+    </div>
+    <div class="card">
+      <h3>📊 Data Science</h3>
+      <p>Data analysis and visualization.</p>
+    </div>
+    <div class="card">
+      <h3>🤖 Machine Learning</h3>
+      <p>Exploring predictive models and ML.</p>
+    </div>
+    <div class="card">
+      <h3>🧠 Artificial Intelligence</h3>
+      <p>Learning AI technologies and applications.</p>
+    </div>
+    <div class="card">
+      <h3>🗄️ SQL</h3>
+      <p>Database querying and management.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="title">Featured Projects</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Voyage Analytics MLOps</h3>
+      <p>Analytics and MLOps project.</p>
+      <a href="https://github.com/Omkar19960/voyage-analytics-mlops">
+        View Project →
+      </a>
+    </div>
+
+    <div class="card">
+      <h3>Customer Churn Prediction</h3>
+      <p>Machine learning prediction project.</p>
+      <a href="https://github.com/Omkar19960/customer-churn-prediction-ml">
+        View Project →
+      </a>
+    </div>
+
+    <div class="card">
+      <h3>Toyota Corolla MLR</h3>
+      <p>Machine learning regression project.</p>
+      <a href="https://github.com/Omkar19960/Toyota-Corolla-MLR">
+        View Project →
+      </a>
+    </div>
+
+    <div class="card">
+      <h3>Power Supply Forecasting</h3>
+      <p>Forecasting and data analysis project.</p>
+      <a href="https://github.com/Omkar19960/Forecasting-Power-supply">
+        View Project →
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="title">Let's Connect</h2>
+  <div class="card" style="text-align:center">
+    <p>Interested in technology, data and AI? Let's connect!</p>
+    <a class="btn" href="https://github.com/Omkar19960">
+      GitHub Profile
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>Designed & Built by Omkar Mortale 💙</p>
+  <p>© 2026 Omkar Mortale. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
