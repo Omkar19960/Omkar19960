@@ -1,95 +1,51 @@
-
 <div align="center">
 
-# Hey, I'm Omkar Mortale 👋
+# Omkar Mortale
 
-### 💻 Aspiring Data Scientist | Python Developer | AI Enthusiast
+**Aspiring data scientist building forecasting, prediction and recommendation apps in Python**
 
-*Turning data into insights and ideas into projects.*
+[Resume](assets/Omkar_Mortale_Resume.pdf) · [Email](mailto:omkarmortale29@gmail.com) · [Portfolio code](https://github.com/Omkar19960/portfolio)
+<!-- Add your links: · [Live portfolio](URL) · [LinkedIn](URL) -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Python+Developer;Data+Science+Learner;Machine+Learning+Explorer;Future+AI+Engineer" />
+<img src="banner.png" width="100%" alt="Omkar Mortale banner">
 
 </div>
-
-<p align="center">
-  <img src="banner.png" width="100%" alt="Omkar Mortale AI Developer Banner">
-</p>
-
-<br/>
----
-
-## 🚀 About Me
-
-- 🎓 Student passionate about technology.
-- 🐍 Learning Python and Data Science.
-- 📊 Interested in Data Analytics and Machine Learning.
-- 🤖 Exploring Artificial Intelligence.
-- 🔭 Building real-world projects.
-- 🌱 Always learning something new.
-
----
-
-## 🛠️ Tech Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,mysql,html,css,js,git,github,vscode" />
-</p>
-
-
-
----
 
 ## 📌 Featured Projects
 
-| Project | Description |
-|---|---|
-| [Voyage Analytics MLOps](https://github.com/Omkar19960/voyage-analytics-mlops) | Analytics and MLOps |
-| [Customer Churn Prediction](https://github.com/Omkar19960/customer-churn-prediction-ml) | Machine Learning |
-| [Toyota Corolla MLR](https://github.com/Omkar19960/Toyota-Corolla-MLR) | Regression project |
-| [Power Supply Forecasting](https://github.com/Omkar19960/Forecasting-Power-supply) | Forecasting |
+### ⚡ [Power Load Forecasting](https://github.com/Omkar19960/Forecasting-Power-supply)
+A Streamlit dashboard for PJM-West electricity load, comparing ARIMA, SARIMA, RNN, LSTM and XGBoost.
+<!-- ![Forecasting dashboard](assets/forecast.png) -->
 
----
+### 🧳 [Voyage Analytics](https://github.com/Omkar19960/voyage-analytics-mlops)
+Travel models for flight price prediction, gender prediction and hotel recommendation, with a Flask API, Docker and GitHub Actions.
+<!-- ![Voyage Analytics app](assets/voyage.png) -->
 
-## 📊 GitHub Analytics
+### 📉 [Customer Churn Prediction](https://github.com/Omkar19960/customer-churn-prediction-ml)
+Predicts which telecom customers are likely to leave, with an interactive Streamlit dashboard.
+<!-- ![Churn dashboard](assets/churn.png) -->
 
-<h2 align="center">🐍 Contribution Snake</h2>
+### 🚗 [Toyota Corolla Price Predictor](https://github.com/Omkar19960/Toyota-Corolla-MLR)
+Estimates used car prices with multiple linear regression. **[Try the live app](https://toyota-corolla-mlr-xwfp7uwfgmzrqnzc8cs2ev.streamlit.app/)**
+<!-- ![Price predictor](assets/toyota.png) -->
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Omkar19960/Omkar19960/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
-</p>
+## 🛠️ Toolbox
 
-<h2 align="center">📊 3D Contribution Graph</h2>
+**Data Science:** Python, SQL, pandas, NumPy, Matplotlib, Seaborn, Plotly, statsmodels, Jupyter
 
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D Contribution Graph"/>
-</p>
+**Machine Learning Engineering:** scikit-learn, XGBoost, LightGBM, MLflow, Flask, FastAPI, Docker, GitHub Actions, Git
 
-<div align="center">
+**AI and Deep Learning:** TensorFlow, Keras, PyTorch, Neural Networks, NLP
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Omkar19960&show_icons=true&theme=tokyonight&hide_border=true" />
+**Generative AI:** LLM APIs, Prompt Engineering, Hugging Face, LangChain, RAG, Vector Databases (FAISS, Chroma)
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Omkar19960&theme=tokyonight&hide_border=true" />
+**Agentic AI:** LangGraph, CrewAI, Tool Calling, Model Context Protocol (MCP)
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omkar19960&layout=compact&theme=tokyonight&hide_border=true" />
+## 🏅 Certifications
 
-</div>
+- **NASSCOM FutureSkills Prime (IT-ITeS SSC), Gold, 77%:** Masters Program in Data Science assessment, Sep 2026 · [View certificate](assets/NASSCOM_Gold_Certificate.pdf)
+- **ExcelR Data Science Programme:** completed with distinction, Aug 2026 · [View certificate](assets/ExcelR_Data_Science_Certificate.pdf)
 
----
+## 🌱 Now
 
-## 🌐 Connect With Me
-
-<p align="center">
-<a href="https://github.com/Omkar19960">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
----
-
-<div align="center">
-
-### 💡 Keep Learning. Keep Building. Keep Growing.
-
-⭐ Thanks for visiting my profile!
-
-</div>
+Improving how I evaluate models and looking for data science internships and entry-level roles.
